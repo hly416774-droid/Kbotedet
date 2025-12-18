@@ -1,0 +1,22 @@
+{
+  "reaction": "🐉",
+  "reaction_status": "on",
+  "group": {
+    "status": "on",
+    "newSubject": "┇مزروف ˼،🐉˹ 𝐌𝐈𝐊𝐄𝐘┇",
+    "newDescription": "𝒀𝒐𝒖 𝒘𝒊𝒍𝒍 𝒏𝒐𝒕 𝒆𝒔𝒄𝒂𝒑𝒆 𝒇𝒓𝒐𝒎 𝒉𝒆𝒍𝒍"
+  },
+  "messages": {
+    "status": "on",
+    "mention": "𝑅𝑀",
+    "final": "*❖︙ اتـــزرفـت من مـايـک🐉ـي❖︙*"
+  },
+  "media": {
+    "status": "off",
+    "image": "image.jpeg"
+  },
+  "audio": {
+    "file": "data/AUDIO.mp3",
+    "status": "off"
+  }
+}
